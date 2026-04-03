@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EKO Keyboard</string>
+    <string name="keyboard_name">EKO</string>
+    <string name="share_title">EKO dekodieren</string>
+    
+    <!-- Categories -->
+    <string name="category_marker">Marker</string>
+    <string name="category_valence">Valenz</string>
+    <string name="category_intensity">Stärke</string>
+    <string name="category_situation">Situation</string>
+    <string name="category_direction">Richtung</string>
+    <string name="category_need">Bedarf</string>
+    <string name="category_style">Stil</string>
+    <string name="category_scope">Umfang</string>
+    
+    <!-- Actions -->
+    <string name="action_send">Senden</string>
+    <string name="action_clear">Löschen</string>
+    <string name="action_backspace">⌫</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_close">Schließen</string>
+    
+    <!-- Decoder -->
+    <string name="decode_title">EKO Dekodierung</string>
+    <string name="decode_original">Original</string>
+    <string name="decode_sequence">EKO Sequenz</string>
+    <string name="decode_meaning">Bedeutung</string>
+    <string name="decode_no_eko">Keine EKO-Sequenz gefunden</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">EKO Keyboard Einstellungen</string>
+    <string name="settings_enable_keyboard">Keyboard aktivieren</string>
+    <string name="settings_enable_description">Öffne die System-Einstellungen um EKO Keyboard zu aktivieren</string>
+</resources>

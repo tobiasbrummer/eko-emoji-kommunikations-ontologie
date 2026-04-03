@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground"
+    android:paddingBottom="8dp">
+
+    <!-- Preview Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="12dp"
+        android:padding="12dp"
+        android:background="@drawable/preview_grid_background">
+
+        <!-- Line 1: 🧶 + Valenz/Intensität + Situation -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/cellMarker1"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:text="🧶"
+                android:textSize="24sp"
+                android:background="@drawable/grid_cell_marker" />
+
+            <TextView
+                android:id="@+id/cellValence"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:gravity="center"
+                android:hint="Stimmung"
+                android:textSize="20sp"
+                android:textColorHint="#80000000"
+                android:background="@drawable/grid_cell_valence"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/cellSituation"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:gravity="center"
+                android:hint="Kontext"
+                android:textSize="20sp"
+                android:textColorHint="#80000000"
+                android:background="@drawable/grid_cell_situation"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- Line 2: 🏷️ + Richtung/Bedarf + Stil/Umfang -->
+        <LinearLayout
+            android:id="@+id/line2Container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp"
+            android:alpha="0.5">
+
+            <TextView
+                android:id="@+id/cellMarker2"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:text="🏷️"
+                android:textSize="24sp"
+                android:background="@drawable/grid_cell_marker" />
+
+            <TextView
+                android:id="@+id/cellNeed"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:gravity="center"
+                android:hint="Bedarf"
+                android:textSize="20sp"
+                android:textColorHint="#80000000"
+                android:background="@drawable/grid_cell_need"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/cellStyle"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:gravity="center"
+                android:hint="Stil"
+                android:textSize="20sp"
+                android:textColorHint="#80000000"
+                android:background="@drawable/grid_cell_style"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- Sentence Preview -->
+        <TextView
+            android:id="@+id/sentencePreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:fontFamily="sans-serif-medium"
+            android:text="Wähle deine Stimmung..."
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Input Section -->
+    <FrameLayout
+        android:id="@+id/inputContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="12dp">
+
+        <!-- Valence + Intensity Section -->
+        <LinearLayout
+            android:id="@+id/sectionValence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/section_valence_bg"
+            android:visibility="visible">
+
+            <!-- Valence Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnValence1"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="😄"
+                    android:textSize="28sp"
+                    android:background="@drawable/emoji_button_bg"
+                    android:layout_margin="4dp" />
+
+                <Button
+                    android:id="@+id/btnValence2"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="😊"
+                    android:textSize="28sp"
+                    android:background="@drawable/emoji_button_bg"
+                    android:layout_margin="4dp" />
+
+                <Button
+                    android:id="@+id/btnValence3"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="😐"
+                    android:textSize="28sp"
+                    android:background="@drawable/emoji_button_bg"
+                    android:layout_margin="4dp" />
+
+                <Button
+                    android:id="@+id/btnValence4"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="😔"
+                    android:textSize="28sp"
+                    android:background="@drawable/emoji_button_bg"
+                    android:layout_margin="4dp" />
+
+                <Button
+                    android:id="@+id/btnValence5"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:text="😠"
+                    android:textSize="28sp"
+                    android:background="@drawable/emoji_button_bg"
+                    android:layout_margin="4dp" />
+            </LinearLayout>
+
+            <!-- Intensity Segmented -->
+            <LinearLayout
+                android:id="@+id/intensityContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <Button
+                    android:id="@+id/btnIntensity1"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="🟢 leicht"
+                    android:textSize="14sp"
+                    android:background="@drawable/segment_left"
+                    android:textColor="#1C1B1F" />
+
+                <Button
+                    android:id="@+id/btnIntensity2"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="🟡 mittel"
+                    android:textSize="14sp"
+                    android:background="@drawable/segment_middle"
+                    android:textColor="#1C1B1F" />
+
+                <Button
+                    android:id="@+id/btnIntensity3"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="🔴 stark"
+                    android:textSize="14sp"
+                    android:background="@drawable/segment_right"
+                    android:textColor="#1C1B1F" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Situation Section -->
+        <LinearLayout
+            android:id="@+id/sectionSituation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/section_situation_bg"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button android:id="@+id/btnSit1" android:layout_width="56dp" android:layout_height="56dp" android:text="⚡" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit2" android:layout_width="56dp" android:layout_height="56dp" android:text="🩹" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit3" android:layout_width="56dp" android:layout_height="56dp" android:text="👥" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit4" android:layout_width="56dp" android:layout_height="56dp" android:text="⏰" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit5" android:layout_width="56dp" android:layout_height="56dp" android:text="🧠" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="4dp">
+
+                <Button android:id="@+id/btnSit6" android:layout_width="56dp" android:layout_height="56dp" android:text="🥇" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit7" android:layout_width="56dp" android:layout_height="56dp" android:text="💭" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit8" android:layout_width="56dp" android:layout_height="56dp" android:text="🍂" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnSit9" android:layout_width="56dp" android:layout_height="56dp" android:text="🔧" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Direction + Need Section -->
+        <LinearLayout
+            android:id="@+id/sectionNeed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/section_need_bg"
+            android:visibility="gone">
+
+            <!-- Direction -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnDirNeed"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="🤲 Brauche"
+                    android:textSize="16sp"
+                    android:background="@drawable/segment_left"
+                    android:textColor="#1C1B1F" />
+
+                <Button
+                    android:id="@+id/btnDirShare"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="🫴 Teile"
+                    android:textSize="16sp"
+                    android:background="@drawable/segment_right"
+                    android:textColor="#1C1B1F" />
+            </LinearLayout>
+
+            <!-- Need -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <Button android:id="@+id/btnNeed1" android:layout_width="56dp" android:layout_height="56dp" android:text="💡" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnNeed2" android:layout_width="56dp" android:layout_height="56dp" android:text="❤️" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnNeed3" android:layout_width="56dp" android:layout_height="56dp" android:text="🔮" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnNeed4" android:layout_width="56dp" android:layout_height="56dp" android:text="📚" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+                <Button android:id="@+id/btnNeed5" android:layout_width="56dp" android:layout_height="56dp" android:text="🛠️" android:textSize="24sp" android:background="@drawable/emoji_button_bg" android:layout_margin="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Style + Scope Section -->
+        <LinearLayout
+            android:id="@+id/sectionStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/section_style_bg"
+            android:visibility="gone">
+
+            <!-- Style -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button android:id="@+id/btnStyle1" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="🔍" android:textSize="20sp" android:background="@drawable/emoji_button_bg" android:layout_margin="2dp" />
+                <Button android:id="@+id/btnStyle2" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="⚖️" android:textSize="20sp" android:background="@drawable/emoji_button_bg" android:layout_margin="2dp" />
+                <Button android:id="@+id/btnStyle3" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="🛡️" android:textSize="20sp" android:background="@drawable/emoji_button_bg" android:layout_margin="2dp" />
+                <Button android:id="@+id/btnStyle4" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="🤝" android:textSize="20sp" android:background="@drawable/emoji_button_bg" android:layout_margin="2dp" />
+            </LinearLayout>
+
+            <!-- Scope -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <Button android:id="@+id/btnScope1" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="🐌 ausführlich" android:textSize="13sp" android:background="@drawable/segment_left" android:textColor="#1C1B1F" />
+                <Button android:id="@+id/btnScope2" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="🐇 normal" android:textSize="13sp" android:background="@drawable/segment_middle" android:textColor="#1C1B1F" />
+                <Button android:id="@+id/btnScope3" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="🐎 kompakt" android:textSize="13sp" android:background="@drawable/segment_right" android:textColor="#1C1B1F" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="12dp"
+        android:paddingTop="12dp">
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Löschen"
+            android:textColor="#6750A4"
+            android:background="?android:attr/selectableItemBackground" />
+
+        <Button
+            android:id="@+id/btnSendLine1"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Senden Z1"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_tonal_background"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Weiter →"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_primary_background"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="2"
+            android:layout_marginStart="8dp"
+            android:text="Senden"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_primary_background" />
+    </LinearLayout>
+
+</LinearLayout>

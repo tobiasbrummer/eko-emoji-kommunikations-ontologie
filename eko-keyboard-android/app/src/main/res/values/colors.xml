@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Theme Colors (md_theme_*) -->
+    <color name="md_theme_primary">#6750A4</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#EADDFF</color>
+    <color name="md_theme_onPrimaryContainer">#21005D</color>
+    
+    <color name="md_theme_secondary">#4CAF50</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#C8E6CF</color>
+    <color name="md_theme_onSecondaryContainer">#1B5E20</color>
+    
+    <color name="md_theme_tertiary">#FF9800</color>
+    <color name="md_theme_onTertiary">#FFFFFF</color>
+    <color name="md_theme_tertiaryContainer">#FFE0B2</color>
+    <color name="md_theme_onTertiaryContainer">#E65100</color>
+    
+    <color name="md_theme_error">#B3261E</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#F9DEDC</color>
+    <color name="md_theme_onErrorContainer">#410E0B</color>
+    
+    <color name="md_theme_surface">#FFFBFE</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+    <color name="md_theme_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_onSurfaceVariant">#49454F</color>
+    
+    <color name="md_theme_outline">#79747E</color>
+    <color name="md_theme_outlineVariant">#CAC4D0</color>
+    
+    <!-- Grid Cell Colors -->
+    <color name="grid_valence_bg">#EADDFF</color>
+    <color name="grid_valence_pressed">#D0BCFF</color>
+    <color name="grid_situation_bg">#C8E6CF</color>
+    <color name="grid_situation_pressed">#A8DAB5</color>
+    <color name="grid_need_bg">#FFE0B2</color>
+    <color name="grid_need_pressed">#FFCC80</color>
+    <color name="grid_style_bg">#CFD8DC</color>
+    <color name="grid_style_pressed">#B0BEC5</color>
+    
+    <!-- EKO Semantic Colors -->
+    <color name="eko_positive">#4CAF50</color>
+    <color name="eko_neutral">#9E9E9E</color>
+    <color name="eko_negative">#F44336</color>
+    <color name="eko_intensity_mild">#8BC34A</color>
+    <color name="eko_intensity_medium">#FFC107</color>
+    <color name="eko_intensity_strong">#FF5722</color>
+</resources>
